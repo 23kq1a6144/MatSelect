@@ -1,0 +1,351 @@
+material,property,value,unit,temperature_c,status
+AISI 1018,Thermal conductivity,51.0,W/mK,25,Unverified typical value
+AISI 1018,Yield strength,370.0,MPa,25,Unverified typical value
+AISI 1018,Hardness,130.0,HV,25,Unverified typical value
+AISI 1018,Density,7.87,g/cm3,25,Unverified typical value
+AISI 1020,Thermal conductivity,51.0,W/mK,25,Unverified typical value
+AISI 1020,Yield strength,350.0,MPa,25,Unverified typical value
+AISI 1020,Hardness,120.0,HV,25,Unverified typical value
+AISI 1020,Density,7.87,g/cm3,25,Unverified typical value
+AISI 1045,Thermal conductivity,49.0,W/mK,25,Unverified typical value
+AISI 1045,Yield strength,450.0,MPa,25,Unverified typical value
+AISI 1045,Hardness,180.0,HV,25,Unverified typical value
+AISI 1045,Density,7.85,g/cm3,25,Unverified typical value
+AISI 1095,Thermal conductivity,46.0,W/mK,25,Unverified typical value
+AISI 1095,Yield strength,570.0,MPa,25,Unverified typical value
+AISI 1095,Hardness,270.0,HV,25,Unverified typical value
+AISI 1095,Density,7.85,g/cm3,25,Unverified typical value
+AISI 4140,Thermal conductivity,42.0,W/mK,25,Unverified typical value
+AISI 4140,Yield strength,655.0,MPa,25,Unverified typical value
+AISI 4140,Hardness,300.0,HV,25,Unverified typical value
+AISI 4140,Density,7.85,g/cm3,25,Unverified typical value
+AISI 4340,Thermal conductivity,44.0,W/mK,25,Unverified typical value
+AISI 4340,Yield strength,860.0,MPa,25,Unverified typical value
+AISI 4340,Hardness,350.0,HV,25,Unverified typical value
+AISI 4340,Density,7.85,g/cm3,25,Unverified typical value
+AISI 52100,Thermal conductivity,46.0,W/mK,25,Unverified typical value
+AISI 52100,Hardness,800.0,HV,25,Unverified typical value
+AISI 52100,Density,7.81,g/cm3,25,Unverified typical value
+AISI 8620,Thermal conductivity,46.0,W/mK,25,Unverified typical value
+AISI 8620,Yield strength,385.0,MPa,25,Unverified typical value
+AISI 8620,Hardness,160.0,HV,25,Unverified typical value
+AISI 8620,Density,7.85,g/cm3,25,Unverified typical value
+AISI 304,Thermal conductivity,16.0,W/mK,25,Unverified typical value
+AISI 304,Yield strength,215.0,MPa,25,Unverified typical value
+AISI 304,Hardness,160.0,HV,25,Unverified typical value
+AISI 304,Density,8.0,g/cm3,25,Unverified typical value
+AISI 316,Thermal conductivity,16.0,W/mK,25,Unverified typical value
+AISI 316,Yield strength,240.0,MPa,25,Unverified typical value
+AISI 316,Hardness,160.0,HV,25,Unverified typical value
+AISI 316,Density,8.0,g/cm3,25,Unverified typical value
+AISI 316L,Thermal conductivity,16.0,W/mK,25,Unverified typical value
+AISI 316L,Yield strength,200.0,MPa,25,Unverified typical value
+AISI 316L,Hardness,150.0,HV,25,Unverified typical value
+AISI 316L,Density,8.0,g/cm3,25,Unverified typical value
+AISI 321,Thermal conductivity,16.0,W/mK,25,Unverified typical value
+AISI 321,Yield strength,240.0,MPa,25,Unverified typical value
+AISI 321,Hardness,160.0,HV,25,Unverified typical value
+AISI 321,Density,8.02,g/cm3,25,Unverified typical value
+AISI 410,Thermal conductivity,25.0,W/mK,25,Unverified typical value
+AISI 410,Yield strength,310.0,MPa,25,Unverified typical value
+AISI 410,Hardness,170.0,HV,25,Unverified typical value
+AISI 410,Density,7.75,g/cm3,25,Unverified typical value
+AISI 420,Thermal conductivity,25.0,W/mK,25,Unverified typical value
+AISI 420,Yield strength,345.0,MPa,25,Unverified typical value
+AISI 420,Hardness,200.0,HV,25,Unverified typical value
+AISI 420,Density,7.75,g/cm3,25,Unverified typical value
+AISI 440C,Thermal conductivity,24.0,W/mK,25,Unverified typical value
+AISI 440C,Yield strength,450.0,MPa,25,Unverified typical value
+AISI 440C,Hardness,270.0,HV,25,Unverified typical value
+AISI 440C,Density,7.65,g/cm3,25,Unverified typical value
+AISI 430,Thermal conductivity,26.0,W/mK,25,Unverified typical value
+AISI 430,Yield strength,310.0,MPa,25,Unverified typical value
+AISI 430,Hardness,160.0,HV,25,Unverified typical value
+AISI 430,Density,7.7,g/cm3,25,Unverified typical value
+17-4 PH stainless,Thermal conductivity,18.0,W/mK,25,Unverified typical value
+17-4 PH stainless,Yield strength,1170.0,MPa,25,Unverified typical value
+17-4 PH stainless,Hardness,380.0,HV,25,Unverified typical value
+17-4 PH stainless,Density,7.8,g/cm3,25,Unverified typical value
+Duplex 2205,Thermal conductivity,19.0,W/mK,25,Unverified typical value
+Duplex 2205,Yield strength,450.0,MPa,25,Unverified typical value
+Duplex 2205,Hardness,260.0,HV,25,Unverified typical value
+Duplex 2205,Density,7.8,g/cm3,25,Unverified typical value
+H13 tool steel,Thermal conductivity,25.0,W/mK,25,Unverified typical value
+H13 tool steel,Yield strength,1380.0,MPa,25,Unverified typical value
+H13 tool steel,Hardness,500.0,HV,25,Unverified typical value
+H13 tool steel,Density,7.8,g/cm3,25,Unverified typical value
+D2 tool steel,Thermal conductivity,20.0,W/mK,25,Unverified typical value
+D2 tool steel,Hardness,700.0,HV,25,Unverified typical value
+D2 tool steel,Density,7.7,g/cm3,25,Unverified typical value
+M2 tool steel,Thermal conductivity,21.0,W/mK,25,Unverified typical value
+M2 tool steel,Hardness,800.0,HV,25,Unverified typical value
+M2 tool steel,Density,8.16,g/cm3,25,Unverified typical value
+Maraging 300,Thermal conductivity,25.0,W/mK,25,Unverified typical value
+Maraging 300,Yield strength,1900.0,MPa,25,Unverified typical value
+Maraging 300,Hardness,540.0,HV,25,Unverified typical value
+Maraging 300,Density,8.0,g/cm3,25,Unverified typical value
+Gray cast iron,Thermal conductivity,48.0,W/mK,25,Unverified typical value
+Gray cast iron,Hardness,220.0,HV,25,Unverified typical value
+Gray cast iron,Density,7.15,g/cm3,25,Unverified typical value
+Ductile cast iron,Thermal conductivity,33.0,W/mK,25,Unverified typical value
+Ductile cast iron,Yield strength,310.0,MPa,25,Unverified typical value
+Ductile cast iron,Hardness,190.0,HV,25,Unverified typical value
+Ductile cast iron,Density,7.1,g/cm3,25,Unverified typical value
+Compacted graphite iron,Thermal conductivity,38.0,W/mK,25,Unverified typical value
+Compacted graphite iron,Yield strength,300.0,MPa,25,Unverified typical value
+Compacted graphite iron,Hardness,210.0,HV,25,Unverified typical value
+Compacted graphite iron,Density,7.1,g/cm3,25,Unverified typical value
+Al 1100,Thermal conductivity,222.0,W/mK,25,Unverified typical value
+Al 1100,Yield strength,35.0,MPa,25,Unverified typical value
+Al 1100,Hardness,28.0,HV,25,Unverified typical value
+Al 1100,Density,2.71,g/cm3,25,Unverified typical value
+Al 2024-T3,Thermal conductivity,121.0,W/mK,25,Unverified typical value
+Al 2024-T3,Yield strength,345.0,MPa,25,Unverified typical value
+Al 2024-T3,Hardness,137.0,HV,25,Unverified typical value
+Al 2024-T3,Density,2.78,g/cm3,25,Unverified typical value
+Al 5052-H32,Thermal conductivity,138.0,W/mK,25,Unverified typical value
+Al 5052-H32,Yield strength,193.0,MPa,25,Unverified typical value
+Al 5052-H32,Hardness,68.0,HV,25,Unverified typical value
+Al 5052-H32,Density,2.68,g/cm3,25,Unverified typical value
+Al 5083,Thermal conductivity,117.0,W/mK,25,Unverified typical value
+Al 5083,Yield strength,145.0,MPa,25,Unverified typical value
+Al 5083,Hardness,80.0,HV,25,Unverified typical value
+Al 5083,Density,2.66,g/cm3,25,Unverified typical value
+Al 6061-T6,Thermal conductivity,167.0,W/mK,25,Unverified typical value
+Al 6061-T6,Yield strength,276.0,MPa,25,Unverified typical value
+Al 6061-T6,Hardness,107.0,HV,25,Unverified typical value
+Al 6061-T6,Density,2.7,g/cm3,25,Unverified typical value
+Al 6063-T5,Thermal conductivity,209.0,W/mK,25,Unverified typical value
+Al 6063-T5,Yield strength,145.0,MPa,25,Unverified typical value
+Al 6063-T5,Hardness,70.0,HV,25,Unverified typical value
+Al 6063-T5,Density,2.7,g/cm3,25,Unverified typical value
+Al 7075-T6,Thermal conductivity,130.0,W/mK,25,Unverified typical value
+Al 7075-T6,Yield strength,503.0,MPa,25,Unverified typical value
+Al 7075-T6,Hardness,175.0,HV,25,Unverified typical value
+Al 7075-T6,Density,2.81,g/cm3,25,Unverified typical value
+A356-T6,Thermal conductivity,151.0,W/mK,25,Unverified typical value
+A356-T6,Yield strength,205.0,MPa,25,Unverified typical value
+A356-T6,Hardness,90.0,HV,25,Unverified typical value
+A356-T6,Density,2.68,g/cm3,25,Unverified typical value
+AlSi10Mg,Thermal conductivity,130.0,W/mK,25,Unverified typical value
+AlSi10Mg,Yield strength,230.0,MPa,25,Unverified typical value
+AlSi10Mg,Hardness,110.0,HV,25,Unverified typical value
+AlSi10Mg,Density,2.67,g/cm3,25,Unverified typical value
+Pure copper,Thermal conductivity,398.0,W/mK,25,Unverified typical value
+Pure copper,Yield strength,70.0,MPa,25,Unverified typical value
+Pure copper,Hardness,50.0,HV,25,Unverified typical value
+Pure copper,Density,8.94,g/cm3,25,Unverified typical value
+C11000 copper,Thermal conductivity,388.0,W/mK,25,Unverified typical value
+C11000 copper,Yield strength,69.0,MPa,25,Unverified typical value
+C11000 copper,Hardness,50.0,HV,25,Unverified typical value
+C11000 copper,Density,8.89,g/cm3,25,Unverified typical value
+Brass C26000,Thermal conductivity,120.0,W/mK,25,Unverified typical value
+Brass C26000,Yield strength,125.0,MPa,25,Unverified typical value
+Brass C26000,Hardness,70.0,HV,25,Unverified typical value
+Brass C26000,Density,8.53,g/cm3,25,Unverified typical value
+Brass C36000,Thermal conductivity,115.0,W/mK,25,Unverified typical value
+Brass C36000,Yield strength,150.0,MPa,25,Unverified typical value
+Brass C36000,Hardness,100.0,HV,25,Unverified typical value
+Brass C36000,Density,8.5,g/cm3,25,Unverified typical value
+Phosphor bronze C51000,Thermal conductivity,69.0,W/mK,25,Unverified typical value
+Phosphor bronze C51000,Yield strength,345.0,MPa,25,Unverified typical value
+Phosphor bronze C51000,Hardness,160.0,HV,25,Unverified typical value
+Phosphor bronze C51000,Density,8.86,g/cm3,25,Unverified typical value
+Aluminium bronze C95400,Thermal conductivity,59.0,W/mK,25,Unverified typical value
+Aluminium bronze C95400,Yield strength,240.0,MPa,25,Unverified typical value
+Aluminium bronze C95400,Hardness,170.0,HV,25,Unverified typical value
+Aluminium bronze C95400,Density,7.45,g/cm3,25,Unverified typical value
+Beryllium copper C17200,Thermal conductivity,107.0,W/mK,25,Unverified typical value
+Beryllium copper C17200,Yield strength,1100.0,MPa,25,Unverified typical value
+Beryllium copper C17200,Hardness,380.0,HV,25,Unverified typical value
+Beryllium copper C17200,Density,8.25,g/cm3,25,Unverified typical value
+CuCrZr,Thermal conductivity,320.0,W/mK,25,Unverified typical value
+CuCrZr,Yield strength,300.0,MPa,25,Unverified typical value
+CuCrZr,Hardness,130.0,HV,25,Unverified typical value
+CuCrZr,Density,8.9,g/cm3,25,Unverified typical value
+Pure titanium Grade 2,Thermal conductivity,16.0,W/mK,25,Unverified typical value
+Pure titanium Grade 2,Yield strength,275.0,MPa,25,Unverified typical value
+Pure titanium Grade 2,Hardness,145.0,HV,25,Unverified typical value
+Pure titanium Grade 2,Density,4.51,g/cm3,25,Unverified typical value
+Ti-6Al-4V,Thermal conductivity,6.7,W/mK,25,Unverified typical value
+Ti-6Al-4V,Yield strength,880.0,MPa,25,Unverified typical value
+Ti-6Al-4V,Hardness,340.0,HV,25,Unverified typical value
+Ti-6Al-4V,Density,4.43,g/cm3,25,Unverified typical value
+Ti-5Al-2.5Sn,Thermal conductivity,7.8,W/mK,25,Unverified typical value
+Ti-5Al-2.5Sn,Yield strength,800.0,MPa,25,Unverified typical value
+Ti-5Al-2.5Sn,Hardness,320.0,HV,25,Unverified typical value
+Ti-5Al-2.5Sn,Density,4.48,g/cm3,25,Unverified typical value
+Inconel 600,Thermal conductivity,14.9,W/mK,25,Unverified typical value
+Inconel 600,Yield strength,310.0,MPa,25,Unverified typical value
+Inconel 600,Hardness,170.0,HV,25,Unverified typical value
+Inconel 600,Density,8.47,g/cm3,25,Unverified typical value
+Inconel 625,Thermal conductivity,9.8,W/mK,25,Unverified typical value
+Inconel 625,Yield strength,460.0,MPa,25,Unverified typical value
+Inconel 625,Hardness,220.0,HV,25,Unverified typical value
+Inconel 625,Density,8.44,g/cm3,25,Unverified typical value
+Inconel 718,Thermal conductivity,11.4,W/mK,25,Unverified typical value
+Inconel 718,Yield strength,1030.0,MPa,25,Unverified typical value
+Inconel 718,Hardness,350.0,HV,25,Unverified typical value
+Inconel 718,Density,8.19,g/cm3,25,Unverified typical value
+Hastelloy C-276,Thermal conductivity,10.2,W/mK,25,Unverified typical value
+Hastelloy C-276,Yield strength,355.0,MPa,25,Unverified typical value
+Hastelloy C-276,Hardness,190.0,HV,25,Unverified typical value
+Hastelloy C-276,Density,8.89,g/cm3,25,Unverified typical value
+Waspaloy,Thermal conductivity,11.0,W/mK,25,Unverified typical value
+Waspaloy,Yield strength,795.0,MPa,25,Unverified typical value
+Waspaloy,Hardness,350.0,HV,25,Unverified typical value
+Waspaloy,Density,8.19,g/cm3,25,Unverified typical value
+Monel 400,Thermal conductivity,22.0,W/mK,25,Unverified typical value
+Monel 400,Yield strength,240.0,MPa,25,Unverified typical value
+Monel 400,Hardness,130.0,HV,25,Unverified typical value
+Monel 400,Density,8.8,g/cm3,25,Unverified typical value
+Invar 36,Thermal conductivity,10.5,W/mK,25,Unverified typical value
+Invar 36,Yield strength,275.0,MPa,25,Unverified typical value
+Invar 36,Hardness,140.0,HV,25,Unverified typical value
+Invar 36,Density,8.05,g/cm3,25,Unverified typical value
+Kovar,Thermal conductivity,17.0,W/mK,25,Unverified typical value
+Kovar,Yield strength,345.0,MPa,25,Unverified typical value
+Kovar,Hardness,160.0,HV,25,Unverified typical value
+Kovar,Density,8.36,g/cm3,25,Unverified typical value
+Nickel 200,Thermal conductivity,70.0,W/mK,25,Unverified typical value
+Nickel 200,Yield strength,150.0,MPa,25,Unverified typical value
+Nickel 200,Hardness,110.0,HV,25,Unverified typical value
+Nickel 200,Density,8.89,g/cm3,25,Unverified typical value
+Magnesium AZ31B,Thermal conductivity,96.0,W/mK,25,Unverified typical value
+Magnesium AZ31B,Yield strength,200.0,MPa,25,Unverified typical value
+Magnesium AZ31B,Hardness,60.0,HV,25,Unverified typical value
+Magnesium AZ31B,Density,1.77,g/cm3,25,Unverified typical value
+Magnesium AZ91D,Thermal conductivity,72.0,W/mK,25,Unverified typical value
+Magnesium AZ91D,Yield strength,160.0,MPa,25,Unverified typical value
+Magnesium AZ91D,Hardness,65.0,HV,25,Unverified typical value
+Magnesium AZ91D,Density,1.81,g/cm3,25,Unverified typical value
+Zinc Zamak 3,Thermal conductivity,113.0,W/mK,25,Unverified typical value
+Zinc Zamak 3,Yield strength,220.0,MPa,25,Unverified typical value
+Zinc Zamak 3,Hardness,85.0,HV,25,Unverified typical value
+Zinc Zamak 3,Density,6.6,g/cm3,25,Unverified typical value
+Pure nickel 201,Thermal conductivity,79.0,W/mK,25,Unverified typical value
+Pure nickel 201,Yield strength,105.0,MPa,25,Unverified typical value
+Pure nickel 201,Hardness,90.0,HV,25,Unverified typical value
+Pure nickel 201,Density,8.89,g/cm3,25,Unverified typical value
+Pure iron,Thermal conductivity,80.0,W/mK,25,Unverified typical value
+Pure iron,Yield strength,120.0,MPa,25,Unverified typical value
+Pure iron,Hardness,80.0,HV,25,Unverified typical value
+Pure iron,Density,7.87,g/cm3,25,Unverified typical value
+Tungsten,Thermal conductivity,173.0,W/mK,25,Unverified typical value
+Tungsten,Yield strength,750.0,MPa,25,Unverified typical value
+Tungsten,Hardness,350.0,HV,25,Unverified typical value
+Tungsten,Density,19.25,g/cm3,25,Unverified typical value
+Molybdenum,Thermal conductivity,138.0,W/mK,25,Unverified typical value
+Molybdenum,Yield strength,450.0,MPa,25,Unverified typical value
+Molybdenum,Hardness,230.0,HV,25,Unverified typical value
+Molybdenum,Density,10.22,g/cm3,25,Unverified typical value
+Tantalum,Thermal conductivity,57.0,W/mK,25,Unverified typical value
+Tantalum,Yield strength,170.0,MPa,25,Unverified typical value
+Tantalum,Hardness,100.0,HV,25,Unverified typical value
+Tantalum,Density,16.69,g/cm3,25,Unverified typical value
+Niobium,Thermal conductivity,54.0,W/mK,25,Unverified typical value
+Niobium,Yield strength,105.0,MPa,25,Unverified typical value
+Niobium,Hardness,80.0,HV,25,Unverified typical value
+Niobium,Density,8.57,g/cm3,25,Unverified typical value
+Chromium,Thermal conductivity,94.0,W/mK,25,Unverified typical value
+Chromium,Hardness,1060.0,HV,25,Unverified typical value
+Chromium,Density,7.19,g/cm3,25,Unverified typical value
+Cobalt,Thermal conductivity,100.0,W/mK,25,Unverified typical value
+Cobalt,Hardness,310.0,HV,25,Unverified typical value
+Cobalt,Density,8.9,g/cm3,25,Unverified typical value
+Zirconium,Thermal conductivity,22.0,W/mK,25,Unverified typical value
+Zirconium,Yield strength,230.0,MPa,25,Unverified typical value
+Zirconium,Hardness,150.0,HV,25,Unverified typical value
+Zirconium,Density,6.51,g/cm3,25,Unverified typical value
+Zircaloy-4,Thermal conductivity,21.5,W/mK,25,Unverified typical value
+Zircaloy-4,Yield strength,380.0,MPa,25,Unverified typical value
+Zircaloy-4,Hardness,200.0,HV,25,Unverified typical value
+Zircaloy-4,Density,6.56,g/cm3,25,Unverified typical value
+Stellite 6,Thermal conductivity,14.8,W/mK,25,Unverified typical value
+Stellite 6,Yield strength,540.0,MPa,25,Unverified typical value
+Stellite 6,Hardness,420.0,HV,25,Unverified typical value
+Stellite 6,Density,8.44,g/cm3,25,Unverified typical value
+Lead,Thermal conductivity,35.0,W/mK,25,Unverified typical value
+Lead,Hardness,5.0,HV,25,Unverified typical value
+Lead,Density,11.34,g/cm3,25,Unverified typical value
+Tin,Thermal conductivity,67.0,W/mK,25,Unverified typical value
+Tin,Hardness,5.0,HV,25,Unverified typical value
+Tin,Density,7.31,g/cm3,25,Unverified typical value
+Silver,Thermal conductivity,429.0,W/mK,25,Unverified typical value
+Silver,Yield strength,55.0,MPa,25,Unverified typical value
+Silver,Hardness,25.0,HV,25,Unverified typical value
+Silver,Density,10.49,g/cm3,25,Unverified typical value
+Gold,Thermal conductivity,318.0,W/mK,25,Unverified typical value
+Gold,Hardness,25.0,HV,25,Unverified typical value
+Gold,Density,19.32,g/cm3,25,Unverified typical value
+Platinum,Thermal conductivity,72.0,W/mK,25,Unverified typical value
+Platinum,Hardness,40.0,HV,25,Unverified typical value
+Platinum,Density,21.45,g/cm3,25,Unverified typical value
+SiC,Thermal conductivity,120.0,W/mK,25,Unverified typical value
+SiC,Hardness,2600.0,HV,25,Unverified typical value
+SiC,Density,3.21,g/cm3,25,Unverified typical value
+Si3N4,Thermal conductivity,30.0,W/mK,25,Unverified typical value
+Si3N4,Hardness,1550.0,HV,25,Unverified typical value
+Si3N4,Density,3.2,g/cm3,25,Unverified typical value
+Al2O3,Thermal conductivity,30.0,W/mK,25,Unverified typical value
+Al2O3,Hardness,1800.0,HV,25,Unverified typical value
+Al2O3,Density,3.95,g/cm3,25,Unverified typical value
+AlN,Thermal conductivity,170.0,W/mK,25,Unverified typical value
+AlN,Hardness,1100.0,HV,25,Unverified typical value
+AlN,Density,3.26,g/cm3,25,Unverified typical value
+ZrO2 (Y-TZP),Thermal conductivity,2.5,W/mK,25,Unverified typical value
+ZrO2 (Y-TZP),Hardness,1250.0,HV,25,Unverified typical value
+ZrO2 (Y-TZP),Density,6.05,g/cm3,25,Unverified typical value
+B4C,Thermal conductivity,35.0,W/mK,25,Unverified typical value
+B4C,Hardness,3000.0,HV,25,Unverified typical value
+B4C,Density,2.52,g/cm3,25,Unverified typical value
+WC-Co,Thermal conductivity,85.0,W/mK,25,Unverified typical value
+WC-Co,Hardness,1500.0,HV,25,Unverified typical value
+WC-Co,Density,14.9,g/cm3,25,Unverified typical value
+TiC,Thermal conductivity,21.0,W/mK,25,Unverified typical value
+TiC,Hardness,3000.0,HV,25,Unverified typical value
+TiC,Density,4.93,g/cm3,25,Unverified typical value
+TiN,Thermal conductivity,19.0,W/mK,25,Unverified typical value
+TiN,Hardness,2100.0,HV,25,Unverified typical value
+TiN,Density,5.4,g/cm3,25,Unverified typical value
+TiB2,Thermal conductivity,65.0,W/mK,25,Unverified typical value
+TiB2,Hardness,3200.0,HV,25,Unverified typical value
+TiB2,Density,4.52,g/cm3,25,Unverified typical value
+MgO,Thermal conductivity,45.0,W/mK,25,Unverified typical value
+MgO,Hardness,700.0,HV,25,Unverified typical value
+MgO,Density,3.58,g/cm3,25,Unverified typical value
+BeO,Thermal conductivity,270.0,W/mK,25,Unverified typical value
+BeO,Hardness,1200.0,HV,25,Unverified typical value
+BeO,Density,3.01,g/cm3,25,Unverified typical value
+Mullite,Thermal conductivity,6.0,W/mK,25,Unverified typical value
+Mullite,Hardness,1200.0,HV,25,Unverified typical value
+Mullite,Density,3.17,g/cm3,25,Unverified typical value
+Cordierite,Thermal conductivity,3.0,W/mK,25,Unverified typical value
+Cordierite,Hardness,800.0,HV,25,Unverified typical value
+Cordierite,Density,2.6,g/cm3,25,Unverified typical value
+Fused silica,Thermal conductivity,1.4,W/mK,25,Unverified typical value
+Fused silica,Hardness,900.0,HV,25,Unverified typical value
+Fused silica,Density,2.2,g/cm3,25,Unverified typical value
+Borosilicate glass,Thermal conductivity,1.2,W/mK,25,Unverified typical value
+Borosilicate glass,Hardness,580.0,HV,25,Unverified typical value
+Borosilicate glass,Density,2.23,g/cm3,25,Unverified typical value
+Graphite (isostatic),Thermal conductivity,100.0,W/mK,25,Unverified typical value
+Graphite (isostatic),Density,1.8,g/cm3,25,Unverified typical value
+Diamond,Thermal conductivity,2000.0,W/mK,25,Unverified typical value
+Diamond,Hardness,9000.0,HV,25,Unverified typical value
+Diamond,Density,3.52,g/cm3,25,Unverified typical value
+PEEK,Thermal conductivity,0.25,W/mK,25,Unverified typical value
+PEEK,Yield strength,95.0,MPa,25,Unverified typical value
+PEEK,Density,1.3,g/cm3,25,Unverified typical value
+PTFE,Thermal conductivity,0.25,W/mK,25,Unverified typical value
+PTFE,Yield strength,23.0,MPa,25,Unverified typical value
+PTFE,Density,2.17,g/cm3,25,Unverified typical value
+Nylon 6/6,Thermal conductivity,0.25,W/mK,25,Unverified typical value
+Nylon 6/6,Yield strength,75.0,MPa,25,Unverified typical value
+Nylon 6/6,Density,1.14,g/cm3,25,Unverified typical value
+Polycarbonate,Thermal conductivity,0.2,W/mK,25,Unverified typical value
+Polycarbonate,Yield strength,62.0,MPa,25,Unverified typical value
+Polycarbonate,Density,1.2,g/cm3,25,Unverified typical value
+UHMWPE,Thermal conductivity,0.45,W/mK,25,Unverified typical value
+UHMWPE,Yield strength,22.0,MPa,25,Unverified typical value
+UHMWPE,Density,0.93,g/cm3,25,Unverified typical value
